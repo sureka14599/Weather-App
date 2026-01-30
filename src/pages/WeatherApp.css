@@ -1,0 +1,243 @@
+.weather-page {
+  min-height: 100vh;
+}
+
+.weather-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(251, 241, 230, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #ea5e52;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  box-shadow: 0px 10px 25px rgba(234, 94, 82, 0.25);
+}
+
+.brand-text h1 {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.brand-text p {
+  font-size: 12px;
+  color: rgba(43, 43, 43, 0.7);
+}
+
+.nav-badge {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #fce1da;
+  border: 1px solid rgba(234, 94, 82, 0.25);
+  color: #2b2b2b;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.weather-card,
+.weather-result {
+  border-radius: 22px;
+  background: #ffffff;
+}
+
+.section-title h2 {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.section-title p {
+  margin: 6px 0 0 0;
+  color: rgba(43, 43, 43, 0.7);
+  font-size: 13px;
+}
+
+.weather-input-group .input-group-text {
+  background: #fbf1e6;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-right: 0;
+  border-radius: 14px 0 0 14px;
+}
+
+.weather-input-group input {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-left: 0;
+  border-right: 0;
+  border-radius: 0;
+  box-shadow: none !important;
+}
+
+.weather-btn {
+  background: #ea5e52 !important;
+  border: none !important;
+  border-radius: 0 14px 14px 0 !important;
+  font-weight: 700;
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+.weather-btn:hover {
+  filter: brightness(0.95);
+}
+
+.quick-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(43, 43, 43, 0.7);
+  margin-bottom: 10px;
+}
+
+.quick-btn {
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #fbf1e6;
+  font-weight: 600;
+}
+
+.quick-btn:hover {
+  background: #fce1da;
+  border-color: rgba(234, 94, 82, 0.35);
+}
+
+.loader-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #fbf1e6;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.loader-box p {
+  font-weight: 600;
+  color: rgba(43, 43, 43, 0.75);
+}
+
+.result-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(43, 43, 43, 0.7);
+}
+
+.result-city {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 0.2px;
+}
+
+.result-desc {
+  color: rgba(43, 43, 43, 0.75);
+  font-size: 14px;
+}
+
+.result-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: #fce1da;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(234, 94, 82, 0.25);
+}
+
+.result-icon i {
+  font-size: 26px;
+  color: #ea5e52;
+}
+
+.result-divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.stat-card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 14px;
+  border-radius: 18px;
+  background: #fbf1e6;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background: #ea5e52;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0px 10px 25px rgba(234, 94, 82, 0.25);
+}
+
+.stat-title {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(43, 43, 43, 0.7);
+}
+
+.stat-value {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.note-box {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: #fce1da;
+  border: 1px solid rgba(234, 94, 82, 0.25);
+}
+
+.note-box i {
+  color: #ea5e52;
+  font-size: 18px;
+  margin-top: 2px;
+}
+
+.note-box p {
+  font-size: 13px;
+  color: rgba(43, 43, 43, 0.85);
+}
+
+.mobile-tip {
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  font-weight: 600;
+  color: rgba(43, 43, 43, 0.75);
+}
+
+@media (max-width: 576px) {
+  .result-city {
+    font-size: 22px;
+  }
+  .weather-btn {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .brand-text h1 {
+    font-size: 16px;
+  }
+}
